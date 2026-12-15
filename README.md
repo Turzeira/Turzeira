@@ -2,8 +2,6 @@
 
 **Dados | Business Intelligence | Negócios | Tecnologia**
 
-[LinkedIn](https://www.linkedin.com/in/arthur-nunes-ribeiro-6890a717b/)
-
 ## Sobre mim
 
 Bacharel em Sistemas de Informação pela Universidade Estadual
