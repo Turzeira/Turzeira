@@ -81,11 +81,15 @@ Aplicação nativa para macOS capaz de ajustar dinamicamente
 a visibilidade da barra de menus conforme o contexto de uso,
 eliminando a necessidade de intervenção manual.
 
+Código-fonte privado.
+
 ### QuickTools
 
 Aplicação nativa para macOS voltada à produtividade e ao
 acesso simplificado a ferramentas durante a utilização de
 aplicações em tela cheia.
+
+Código-fonte privado.
 
 ## Competências
 
